@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add an impact for someone who didn&#x27;t register <c2><b7> USD GivePulse Training</title>
+<meta name="claude:search" content="Tutorial for USD GivePulse admins on adding impacts on someone else&#x27;s behalf from the group dashboard, plus importing many impacts with a CSV template.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="index.html">GivePulse Training <span>USD Mulvaney Center</span></a>
+    <div class="search">
+      <label for="q" class="sr">Search USD GivePulse training</label>
+      <input id="q" type="search" placeholder="Search training, e.g. timesheet" autocomplete="off" aria-controls="results">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="viewing" id="viewing"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#glance">At a glance</a></li><li><a href="#one">One person</a></li><li><a href="#many">Many people at once</a></li><li><a href="#know">Good to know</a></li><li><a href="#related">Related tutorials</a></li></ol></nav>
+  <main>
+<p class="crumb"><a href="index.html">Home</a> / Admin &amp; staff / Impacts</p>
+<h1>Add an impact for someone who didn't register</h1>
+<p class="lede">Record hours for a person who served but never signed up, or for many people at once.</p>
+<div class="facts"><span><b>Time:</b> 5 min</span><span><b>Access:</b> group admin</span></div>
+<aside class="prog-note" id="prog-note" aria-live="polite" hidden></aside>
+<div class="path"><p class="path-label">Start here</p><ol><li><span class="btnlike">Manage</span></li><li><span class="btnlike">Your group</span></li><li><span class="btnlike">Impacts</span></li><li><span class="btnlike final">Add Impact</span></li></ol></div>
+<section id="glance">
+<h2>At a glance</h2>
+<ul class="glance"><li><span class="want">One person</span><span><span class="ui">Impacts</span> → <span class="ui">Add Impact</span> → choose the person</span></li><li><span class="want">Many people</span><span>Import a CSV from the <span class="ui">Add Impact</span> page</span></li><li><span class="want">Yourself</span><span>Use the <span class="ui">User</span> tab on <span class="ui">Add Impact</span></span></li></ul>
+</section>
+<section id="one">
+<h2>One person</h2>
+<ol class="steps"><li><h3>Open your group</h3><p><span class="ui">Manage</span> → <span class="ui">Your group</span></p></li><li><h3>Start a new impact</h3><p><span class="ui">Impacts</span> → <span class="ui">Add Impact</span></p><div class="shot">Screenshot: Add Impact page</div></li><li><h3>Pick the person</h3><p>Choose the user the impact belongs to</p></li><li><h3>Fill in the details</h3><p>Date, time, hours, and any required questions</p></li><li><h3>Submit</h3><p>Then <a href="verify-impacts.html">verify it</a> if needed</p></li></ol>
+</section>
+<section id="many">
+<h2>Many people at once</h2>
+<ol class="steps"><li><h3>Get the template</h3><p>At the bottom of the import tab on <span class="ui">Add Impact</span></p></li><li><h3>Fill one row per impact</h3><p>Keep the template's column names</p></li><li><h3>Upload the CSV</h3><p>Check the imported records in <span class="ui">Manage Impacts</span></p></li></ol>
+</section>
+<section id="know">
+<h2>Good to know</h2>
+<ol class="mistakes"><li><b>Impacts you add for yourself are verified automatically.</b> Untick that option if someone else should review it.</li><li><b>Check for an existing impact first.</b> Avoid creating a duplicate.</li><li><b>Walk-ins at events?</b> <a href="check-in.html">Check them in</a> instead, which records the impact for you.</li></ol>
+</section>
+<section id="related"><h2>Related tutorials</h2><ul class="related" id="related-list"></ul><footer>Questions? Contact the USD GivePulse support team (add office hours and email here).</footer></section>
+  </main>
+</div>
+
+<script src="catalog.js"></script>
+<script>
+  initTutorial('addfor', ['verify','edit','checkin','roles']);
+</script>
+</body>
+</html>

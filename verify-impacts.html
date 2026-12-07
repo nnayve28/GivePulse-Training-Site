@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify Impacts and Timesheets · USD GivePulse Training</title>
+<meta name="claude:search" content="A training tutorial page for GivePulse group admins on verifying impacts and timesheets, with site-wide tutorial search, a role switcher, and a program picker that shows program-specific notes. Readers follow a click path, numbered steps, a pre-verification checklist, tabs for single, bulk and timesheet verification, a picker for fixing errors, and a short quiz. Clean navy and blue help-center style with a sticky role switcher and section menu. Also known as a how-to guide or knowledge base article.">
+<!-- Fonts: Bricolage Grotesque (headings) + Atkinson Hyperlegible (body) via jsdelivr. -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="index.html">GivePulse Training <span>USD Mulvaney Center</span></a>
+    <div class="search">
+      <label for="q" class="sr">Search USD GivePulse training</label>
+      <input id="q" type="search" placeholder="Search training, e.g. timesheet" autocomplete="off" aria-controls="results">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="viewing" id="viewing"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="On this page">
+    <p>On this page</p>
+    <ol>
+      <li><a href="#glance">At a glance</a></li>
+      <li><a href="#statuses">What verifying means</a></li>
+      <li><a href="#open">Open your impacts</a></li>
+      <li><a href="#check">Check before you verify</a></li>
+      <li><a href="#verify">Verify</a></li>
+      <li><a href="#wrong">When something's wrong</a></li>
+      <li><a href="#mistakes">Common mistakes</a></li>
+      <li><a href="#quiz">Quick check</a></li>
+      <li><a href="#related">Related tutorials</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <p class="crumb"><a href="index.html">Home</a> / Admin &amp; staff / Impacts</p>
+    <h1>Verify impacts and timesheets</h1>
+    <p class="lede">Review logged hours, then verify, fix, or dispute them.</p>
+    <div class="facts">
+      <span><b>Time:</b> 10 min</span>
+      <span><b>Access:</b> group admin or Events Manager</span>
+    </div>
+
+    <aside class="prog-note" id="prog-note" aria-live="polite" hidden></aside>
+
+    <div class="path">
+      <p class="path-label">Start here</p>
+      <ol>
+        <li><span class="btnlike">Manage</span></li>
+        <li><span class="btnlike">Your group</span></li>
+        <li><span class="btnlike">Impacts</span></li>
+        <li><span class="btnlike final">Manage Impacts</span></li>
+      </ol>
+    </div>
+
+    <section id="glance">
+      <h2>At a glance</h2>
+      <ul class="glance">
+        <li><span class="want">Verify one impact</span><span>That impact's <span class="ui">Actions</span> → <span class="ui">Verify</span></span></li>
+        <li><span class="want">Verify several at once</span><span>Tick the checkboxes → <span class="ui">Bulk Actions</span> → <span class="ui">Verify Selected</span></span></li>
+        <li><span class="want">Verify a whole timesheet</span><span><span class="ui">Timesheets</span> tab → <span class="ui">Actions</span> → <span class="ui">Verify</span></span></li>
+        <li><span class="want">Something looks wrong</span><span>Don't verify. <a href="#wrong">See the fix</a></span></li>
+      </ul>
+    </section>
+
+    <section id="statuses">
+      <h2>What verifying means</h2>
+      <div class="statuses">
+        <div class="status s-pending"><b>Pending</b><span>Waiting for review</span></div>
+        <div class="status s-verified"><b>Verified</b><span>Approved</span></div>
+        <div class="status s-disputed"><b>Disputed</b><span>Rejected</span></div>
+      </div>
+      <p>Only verified hours count in USD's records.</p>
+    </section>
+
+    <section id="open">
+      <h2>Open your group's impacts</h2>
+      <ol class="steps">
+        <li>
+          <h3>Log in with USD single sign-on</h3>
+          <p><span class="ui">Single Sign On (SSO)</span> → "University of San Diego"</p>
+        </li>
+        <li>
+          <h3>Open your group's dashboard</h3>
+          <p><span class="ui">Manage</span> (top right) → your group</p>
+          <div class="shot">Screenshot: top toolbar with the Manage menu open</div>
+        </li>
+        <li>
+          <h3>Go to the impacts table</h3>
+          <p>Left sidebar: <span class="ui">Impacts</span> → <span class="ui">Manage Impacts</span></p>
+          <div class="shot">Screenshot: Manage Impacts table</div>
+        </li>
+        <li>
+          <h3>Narrow the list</h3>
+          <p>Filter to pending impacts. <span class="ui">Configure Layout</span> changes columns.</p>
+        </li>
+      </ol>
+      <div class="note">
+        <b>Shortcut.</b>
+        <p>Top menu: <span class="ui">Manage</span> → <span class="ui">Impacts</span> opens your review queue.</p>
+      </div>
+    </section>
+
+    <section id="check">
+      <h2>Check before you verify</h2>
+      <ul class="checks" id="checks">
+        <li><label><input type="checkbox"><span><b>Date</b> is right</span></label></li>
+        <li><label><input type="checkbox"><span><b>Hours</b> are realistic</span></label></li>
+        <li><label><input type="checkbox"><span><b>Event or group</b> is correct</span></label></li>
+        <li><label><input type="checkbox"><span><b>Reflection</b> is filled in, if required</span></label></li>
+      </ul>
+      <p class="check-status" id="check-status" aria-live="polite"></p>
+    </section>
+
+    <section id="verify">
+      <h2>Verify</h2>
+      <div class="tabs" role="tablist" aria-label="Ways to verify">
+        <button role="tab" id="t1" aria-controls="p1" aria-selected="true">One impact</button>
+        <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Several at once</button>
+        <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">A timesheet</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+        <ol class="steps">
+          <li><h3>Find the impact</h3><p>In <span class="ui">Manage Impacts</span></p></li>
+          <li><h3>Scroll to the far right</h3><p>To the <span class="ui">Actions</span> column</p></li>
+          <li><h3>Verify it</h3><p><span class="ui">Actions</span> → <span class="ui">Verify</span></p>
+            <div class="shot">Screenshot: Actions menu showing Verify and Dispute</div></li>
+        </ol>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <ol class="steps">
+          <li><h3>Select the impacts you've checked</h3><p>Tick their checkboxes</p></li>
+          <li><h3>Verify them together</h3><p><span class="ui">Bulk Actions</span> → <span class="ui">Verify Selected</span></p></li>
+        </ol>
+        <div class="note warn"><b>Only select what you've checked.</b></div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+        <h3>The whole timesheet</h3>
+        <ol class="steps">
+          <li><h3>Open the Timesheets tab</h3><p><span class="ui">Manage Impacts</span> → <span class="ui">Timesheets</span></p></li>
+          <li><h3>Verify it</h3><p><span class="ui">Actions</span> → <span class="ui">Verify</span></p></li>
+        </ol>
+        <h3>Only some rows</h3>
+        <ol class="steps">
+          <li><h3>Stay on the Impacts tab</h3><p>Each row appears as its own impact</p></li>
+          <li><h3>Show the Timesheet column</h3><p>Turn it on in <span class="ui">Configure Layout</span></p></li>
+          <li><h3>Verify each confirmed row</h3><p><span class="ui">Actions</span> → <span class="ui">Verify</span>.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="wrong">
+      <h2>When something's wrong</h2>
+      <div class="note stop"><b>Never verify to fix a mistake.</b><p>Verifying approves it as is.</p></div>
+      <p>What went wrong?</p>
+      <div class="picker" role="group" aria-label="What went wrong">
+        <button type="button" aria-pressed="false" data-fix="resend">They entered wrong hours or details</button>
+        <button type="button" aria-pressed="false" data-fix="edit">I know the correct info</button>
+        <button type="button" aria-pressed="false" data-fix="dispute">It didn't happen or isn't my group's</button>
+        <button type="button" aria-pressed="false" data-fix="row">One row of a timesheet is wrong</button>
+      </div>
+      <div class="answer" id="fix" aria-live="polite"><p class="empty">Pick one above.</p></div>
+      <div class="note todo"><b>USD rule to confirm.</b><p>Mulvaney staff: when to resend, edit, or dispute.</p></div>
+    </section>
+
+    <section id="mistakes">
+      <h2>Common mistakes</h2>
+      <ol class="mistakes">
+        <li><b>Verifying to clear the queue.</b> Unchecked hours become official.</li>
+        <li><b>Disputing one row silently.</b> It flags the whole timesheet.</li>
+        <li><b>Reporting total hours.</b> Report verified hours only.</li>
+        <li><b>Adding a duplicate.</b> Fix the original instead.</li>
+      </ol>
+      <div class="shot">Video: GivePulse Admin Functions, verifying segment 5:56–7:20 (embed once it's on YouTube)</div>
+    </section>
+
+    <section id="quiz">
+      <h2>Quick check</h2>
+      <div class="q" data-right="b">
+        <p class="ask">A volunteer logged 6 hours for a 3-hour event. What do you do?</p>
+        <div class="opts">
+          <button type="button" data-o="a">Verify it, then fix the hours later</button>
+          <button type="button" data-o="b">Send it back or correct it before verifying</button>
+          <button type="button" data-o="c">Add a second impact with the right hours</button>
+        </div>
+        <p class="why" hidden><b>Send it back or correct it.</b> Never verify or duplicate.</p>
+      </div>
+      <div class="q" data-right="c">
+        <p class="ask">You dispute one row of a timesheet. What happens to the rest?</p>
+        <div class="opts">
+          <button type="button" data-o="a">Nothing, only that row is disputed</button>
+          <button type="button" data-o="b">The other rows are verified automatically</button>
+          <button type="button" data-o="c">The whole timesheet is treated as disputed</button>
+        </div>
+        <p class="why" hidden><b>The whole timesheet.</b> Tell them first.</p>
+      </div>
+      <div class="q" data-right="a">
+        <p class="ask">Which hours belong in an official USD report?</p>
+        <div class="opts">
+          <button type="button" data-o="a">Verified hours</button>
+          <button type="button" data-o="b">GivePulse platform-wide hours</button>
+          <button type="button" data-o="c">All hours, including pending</button>
+        </div>
+        <p class="why" hidden><b>Verified hours.</b> Totals include pending ones.</p>
+      </div>
+    </section>
+
+    <section id="related">
+      <h2>Related tutorials</h2>
+      <ul class="related" id="related-list"></ul>
+      <footer>Questions? Contact the USD GivePulse support team (add office hours and email here).</footer>
+    </section>
+  </main>
+</div>
+
+<script src="catalog.js"></script>
+<script>
+  initTutorial('verify', ['edit','addfor','export','roles']);
+
+  // Checklist
+  const boxes = [...document.querySelectorAll('#checks input')], cs = document.getElementById('check-status');
+  boxes.forEach(b => b.addEventListener('change', () => {
+    const n = boxes.filter(x => x.checked).length;
+    cs.className = 'check-status' + (n === boxes.length ? ' ok' : '');
+    cs.textContent = n === boxes.length ? 'All four check out. You can verify this impact.' : `${n} of ${boxes.length} confirmed.`;
+  }));
+
+  // Fix picker
+  const fixes = {
+    resend: ['Resend the verification request', 'They fix and resubmit it. It returns as pending.'],
+    edit: ['Edit it', '<span class="ui">Actions</span> → <span class="ui">Edit</span> → <span class="ui">Update Impact</span>, then verify.'],
+    dispute: ['Dispute it', 'Choose <span class="ui">Actions</span> → <span class="ui">Dispute</span>.'],
+    row: ['Dispute that row', 'Open the timesheet → row\'s date link → <span class="ui">Actions</span> → <span class="ui">Dispute</span>. This disputes the whole timesheet, so tell them first.']
+  };
+  const fixBox = document.getElementById('fix');
+  document.querySelectorAll('.picker button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.picker button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const [h, p] = fixes[b.dataset.fix];
+    fixBox.innerHTML = `<h3>${h}</h3><p>${p}</p>`;
+  }));
+
+</script>
+</body>
+</html>

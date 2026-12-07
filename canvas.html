@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use GivePulse with Canvas · USD GivePulse Training</title>
+<meta name="claude:search" content="A training tutorial page on using GivePulse with Canvas at USD, with separate faculty and student views. Faculty learn to link GivePulse from a course module or turn on the GivePulse course menu item; students learn to log course hours from Canvas. Navy and blue help-center style with tabs, steps and a short quiz.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="index.html">GivePulse Training <span>USD Mulvaney Center</span></a>
+    <div class="search">
+      <label for="q" class="sr">Search USD GivePulse training</label>
+      <input id="q" type="search" placeholder="Search training, e.g. timesheet" autocomplete="off" aria-controls="results">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="viewing" id="viewing"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="On this page">
+    <p>On this page</p>
+    <ol>
+      <li><a href="#glance">At a glance</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#guide">Step by step</a></li>
+      <li><a href="#know">Good to know</a></li>
+      <li><a href="#quiz">Quick check</a></li>
+      <li><a href="#related">Related tutorials</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <p class="crumb"><a href="index.html">Home</a> / Faculty &amp; students / Canvas</p>
+    <h1>Use GivePulse with Canvas</h1>
+    <p class="lede">Get students from your Canvas course to GivePulse to log their hours.</p>
+    <div class="facts">
+      <span><b>Time:</b> 5 min</span>
+      <span><b>Canvas:</b> <a href="https://canvas.sandiego.edu" target="_blank" rel="noopener">canvas.sandiego.edu</a></span>
+    </div>
+
+    <aside class="prog-note" id="prog-note" aria-live="polite" hidden></aside>
+
+    <div class="note todo">
+      <b>USD setup to confirm.</b>
+      <p>Mulvaney staff: is the GivePulse app installed in USD's Canvas? Until it is, use the module link in Option 1.</p>
+    </div>
+
+    <div class="path">
+      <p class="path-label">Start here</p>
+      <ol>
+        <li><span class="btnlike">Canvas</span></li>
+        <li><span class="btnlike">Your course</span></li>
+        <li><span class="btnlike final">GivePulse</span></li>
+      </ol>
+    </div>
+
+    <section id="glance">
+      <h2>At a glance</h2>
+      <ul class="glance">
+        <li><span class="want">Faculty: link students to GivePulse</span><span><span class="ui">Modules</span> → <span class="ui">+</span> → <span class="ui">External URL</span></span></li>
+        <li><span class="want">Faculty: show GivePulse in the course menu</span><span><span class="ui">Settings</span> → <span class="ui">Navigation</span> → enable GivePulse</span></li>
+        <li><span class="want">Students: log course hours</span><span><span class="ui">Add Impact</span> → pick your course</span></li>
+      </ul>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <div class="statuses">
+        <div class="status s-verified"><b>One login</b><span>Opens GivePulse already signed in</span></div>
+        <div class="status s-pending"><b>Roles carry over</b><span>Instructors become admins, students members</span></div>
+        <div class="status s-disputed"><b>No roster import</b><span>The course must already exist in GivePulse</span></div>
+      </div>
+    </section>
+
+    <section id="guide">
+      <h2>Step by step</h2>
+      <div class="tabs" role="tablist" aria-label="Who you are">
+        <button role="tab" id="t1" aria-controls="p1" aria-selected="true" data-role="faculty">Faculty</button>
+        <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" data-role="student">Students</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+        <h3>Option 1: Add a link in a module</h3>
+        <p class="hint">Works today, no setup needed.</p>
+        <ol class="steps">
+          <li><h3>Copy your GivePulse link</h3><p>Your class page in GivePulse, or <a href="https://sandiego.givepulse.com/group/248243-university-of-san-diego" target="_blank" rel="noopener">USD's GivePulse page</a></p></li>
+          <li><h3>Add it to a module</h3><p><span class="ui">Modules</span> → <span class="ui">+</span> → <span class="ui">External URL</span></p>
+            <div class="shot">Screenshot: Canvas Add Item with External URL selected</div></li>
+          <li><h3>Name it and save</h3><p>"Log your hours in GivePulse." Tick <span class="ui">Load in a new tab</span>.</p></li>
+        </ol>
+
+        <h3 style="margin-top:1.5rem">Option 2: Turn on the GivePulse menu item</h3>
+        <p class="hint">Only if USD has installed the GivePulse app. It's hidden by default.</p>
+        <ol class="steps">
+          <li><h3>Open course navigation settings</h3><p><span class="ui">Settings</span> → <span class="ui">Navigation</span></p></li>
+          <li><h3>Enable GivePulse</h3><p>Drag it into the visible list, then <span class="ui">Save</span></p>
+            <div class="shot">Screenshot: Canvas Navigation tab with GivePulse enabled</div></li>
+          <li><h3>Open it</h3><p>Click <span class="ui">GivePulse</span> in your course menu. You land on your course's manage page.</p></li>
+        </ol>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+        <ol class="steps">
+          <li><h3>Open your course in Canvas</h3><p><a href="https://canvas.sandiego.edu" target="_blank" rel="noopener">canvas.sandiego.edu</a></p></li>
+          <li><h3>Go to GivePulse</h3><p>Click <span class="ui">GivePulse</span> in the course menu, or the link your instructor posted</p></li>
+          <li><h3>Log your hours</h3><p><span class="ui">Add Impact</span>, then answer "Is this for a course?" with your course</p>
+            <div class="shot">Screenshot: Add Impact course engagement section</div></li>
+        </ol>
+        <div class="note">
+          <b>No GivePulse link in your course?</b>
+          <p>Log in to GivePulse with USD SSO and use <span class="ui">Add Impact</span>. Your active courses show up automatically.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="know">
+      <h2>Good to know</h2>
+      <ol class="mistakes">
+        <li><b>Your roster doesn't come from Canvas.</b> Courses and students reach GivePulse separately.</li>
+        <li><b>Course not in GivePulse?</b> Contact the Mulvaney Center before the term starts.</li>
+        <li><b>Use one link per course.</b> Two GivePulse links confuse students about where to log.</li>
+      </ol>
+    </section>
+
+    <section id="quiz">
+      <h2>Quick check</h2>
+      <div class="q" data-right="b">
+        <p class="ask">USD hasn't installed the GivePulse app yet. How do students get there from Canvas?</p>
+        <div class="opts">
+          <button type="button" data-o="a">They can't until it's installed</button>
+          <button type="button" data-o="b">A module link the instructor adds</button>
+          <button type="button" data-o="c">Canvas adds GivePulse on its own</button>
+        </div>
+        <p class="why" hidden><b>A module link.</b> It works today with no setup.</p>
+      </div>
+      <div class="q" data-right="c">
+        <p class="ask">Does connecting Canvas add your students to GivePulse?</p>
+        <div class="opts">
+          <button type="button" data-o="a">Yes, the whole roster</button>
+          <button type="button" data-o="b">Only students who click the link</button>
+          <button type="button" data-o="c">No, the roster comes in separately</button>
+        </div>
+        <p class="why" hidden><b>No.</b> The Canvas connection signs people in but doesn't import rosters.</p>
+      </div>
+    </section>
+
+    <section id="related">
+      <h2>Related tutorials</h2>
+      <ul class="related" id="related-list"></ul>
+      <footer>Questions? Contact the USD GivePulse support team (add office hours and email here).</footer>
+    </section>
+  </main>
+</div>
+
+<script src="catalog.js"></script>
+<script>
+  initTutorial('canvas', ['class','course','term','log']);
+</script>
+</body>
+</html>

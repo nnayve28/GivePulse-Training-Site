@@ -1,0 +1,2339 @@
+{
+  "_readme": "Tutorial content for build_site.R. [[Name]] = a GivePulse button. [text](page.html) = link. Edit, then run: Rscript build_site.R",
+  "pages": [
+    {
+      "id": "edit",
+      "file": "edit-impact.html",
+      "title": "Edit or correct an impact",
+      "lede": "Fix a wrong date, hours, verifier, or sharing setting before you verify.",
+      "crumb": "Admin &amp; staff / Impacts",
+      "search": "Tutorial for USD GivePulse admins on editing an impact record: open Manage Impacts, use Actions then Edit, update fields, and save with Update Impact. Covers when to edit versus send back.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "5 min"
+        },
+        {
+          "label": "Access",
+          "value": "group admin"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Manage",
+        "Your group",
+        "Impacts",
+        "Manage Impacts"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Edit an impact",
+                  "how": "[[Actions]] → [[Edit]] → [[Update Impact]]"
+                },
+                {
+                  "want": "The person should fix it",
+                  "how": "Resend the verification request instead"
+                },
+                {
+                  "want": "It never happened",
+                  "how": "Dispute it, don't edit it"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Edit an impact",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open the impacts table",
+                  "text": "[[Impacts]] → [[Manage Impacts]]",
+                  "screenshot": "Manage Impacts table"
+                },
+                {
+                  "title": "Find the record",
+                  "text": "Filter by person, date, or status",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Open the editor",
+                  "text": "[[Actions]] → [[Edit]]",
+                  "screenshot": "Actions menu with Edit"
+                },
+                {
+                  "title": "Change what's wrong",
+                  "text": "Verifier, date and time, hours, or sharing settings",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Save",
+                  "text": "[[Update Impact]], then [verify it](verify-impacts.html) if it's now accurate",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "choose",
+          "title": "Edit, send back, or dispute?",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Situation",
+                "Do this"
+              ],
+              "rows": [
+                [
+                  "You know the correct info",
+                  "Edit it"
+                ],
+                [
+                  "Only the person knows the right info",
+                  "Resend the verification request"
+                ],
+                [
+                  "The service didn't happen",
+                  "Dispute it"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "style": "todo",
+              "title": "USD rule to confirm.",
+              "text": "Mulvaney staff: when admins should edit vs. send back."
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Never add a second impact to fix one.",
+                  "text": "It creates a duplicate in USD's data."
+                },
+                {
+                  "title": "Don't verify to fix mistakes.",
+                  "text": "Correct first, then verify."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "verify",
+        "addfor",
+        "export",
+        "fix"
+      ]
+    },
+    {
+      "id": "addfor",
+      "file": "add-impact-for-someone.html",
+      "title": "Add an impact for someone who didn't register",
+      "lede": "Record hours for a person who served but never signed up, or for many people at once.",
+      "crumb": "Admin &amp; staff / Impacts",
+      "search": "Tutorial for USD GivePulse admins on adding impacts on someone else's behalf from the group dashboard, plus importing many impacts with a CSV template.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "5 min"
+        },
+        {
+          "label": "Access",
+          "value": "group admin"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Manage",
+        "Your group",
+        "Impacts",
+        "Add Impact"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "One person",
+                  "how": "[[Impacts]] → [[Add Impact]] → choose the person"
+                },
+                {
+                  "want": "Many people",
+                  "how": "Import a CSV from the [[Add Impact]] page"
+                },
+                {
+                  "want": "Yourself",
+                  "how": "Use the [[User]] tab on [[Add Impact]]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "one",
+          "title": "One person",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open your group",
+                  "text": "[[Manage]] → [[Your group]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Start a new impact",
+                  "text": "[[Impacts]] → [[Add Impact]]",
+                  "screenshot": "Add Impact page"
+                },
+                {
+                  "title": "Pick the person",
+                  "text": "Choose the user the impact belongs to",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Fill in the details",
+                  "text": "Date, time, hours, and any required questions",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Submit",
+                  "text": "Then [verify it](verify-impacts.html) if needed",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "many",
+          "title": "Many people at once",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Get the template",
+                  "text": "At the bottom of the import tab on [[Add Impact]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Fill one row per impact",
+                  "text": "Keep the template's column names",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Upload the CSV",
+                  "text": "Check the imported records in [[Manage Impacts]]",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Impacts you add for yourself are verified automatically.",
+                  "text": "Untick that option if someone else should review it."
+                },
+                {
+                  "title": "Check for an existing impact first.",
+                  "text": "Avoid creating a duplicate."
+                },
+                {
+                  "title": "Walk-ins at events?",
+                  "text": "[Check them in](check-in.html) instead, which records the impact for you."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "verify",
+        "edit",
+        "checkin",
+        "roles"
+      ]
+    },
+    {
+      "id": "roles",
+      "file": "roles-and-access.html",
+      "title": "Give someone admin, event, or check-in access",
+      "lede": "Pick the smallest role that lets someone do their job, and remove it when they're done.",
+      "crumb": "Admin &amp; staff / Users",
+      "search": "Tutorial for USD GivePulse admins on group roles: Administrator, Primary Administrator, Events Manager, Check-in Attendant, Shift Administrator, and Member, and how to add, change, or remove them.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "5 min"
+        },
+        {
+          "label": "Access",
+          "value": "group admin"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Manage",
+        "Your group",
+        "Users",
+        "Manage Users"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Change someone's role",
+                  "how": "Their row in [[Manage Users]] → [[Actions]]"
+                },
+                {
+                  "want": "Add someone new",
+                  "how": "[[Users]] → [[Add User]], or import a CSV"
+                },
+                {
+                  "want": "Remove access",
+                  "how": "Same [[Actions]] menu in [[Manage Users]]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pick",
+          "title": "Choose the right role",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Role",
+                "Can do",
+                "Limit"
+              ],
+              "rows": [
+                [
+                  "Administrator",
+                  "Everything: settings, people, events, impacts, roles",
+                  "Keep the number small"
+                ],
+                [
+                  "Primary Administrator",
+                  "Same as Administrator; the group's public contact",
+                  "One per group"
+                ],
+                [
+                  "Events Manager",
+                  "Manage existing events, registrants, messages",
+                  "Can't create new events"
+                ],
+                [
+                  "Check-in Attendant",
+                  "Sign people in at events",
+                  "No group admin access"
+                ],
+                [
+                  "Shift Administrator",
+                  "Manage one assigned shift",
+                  "Only that shift"
+                ],
+                [
+                  "Member",
+                  "Access to private group content",
+                  "No admin access"
+                ]
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "Volunteer, Registrant, Donor, and Ticket Buyer are assigned by GivePulse automatically. Don't set them by hand."
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Change a role",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open the users table",
+                  "text": "[[Users]] → [[Manage Users]]",
+                  "screenshot": "Manage Users table"
+                },
+                {
+                  "title": "Find the person",
+                  "text": "Search or filter the table",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Pick the role",
+                  "text": "Scroll right → [[Actions]] → choose the role",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Before you grant access",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Confirm their USD responsibility.",
+                  "text": "And which group or subgroup they need."
+                },
+                {
+                  "title": "Use event or check-in roles when possible.",
+                  "text": "Full admin is rarely needed."
+                },
+                {
+                  "title": "Remove temporary access at term end.",
+                  "text": ""
+                },
+                {
+                  "title": "Admin access flows down.",
+                  "text": "A parent-group admin can manage its subgroups."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "style": "warn",
+              "title": "Plan limits.",
+              "text": "Adding more admins can depend on USD's GivePulse subscription."
+            }
+          ]
+        }
+      ],
+      "related": [
+        "affil",
+        "event",
+        "checkin",
+        "verify"
+      ]
+    },
+    {
+      "id": "export",
+      "file": "export-hours.html",
+      "title": "Export verified hours for reports",
+      "lede": "Pull a clean CSV of verified hours for USD reporting.",
+      "crumb": "Admin &amp; staff / Reporting",
+      "search": "Tutorial for USD GivePulse admins and faculty on exporting impact and user data to CSV, filtering to verified hours, and choosing columns with Configure Layout.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "5 min"
+        },
+        {
+          "label": "Access",
+          "value": "group or class admin"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Manage",
+        "Your group",
+        "Impacts",
+        "Manage Impacts"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Hours report",
+                  "how": "Filter [[Manage Impacts]] to verified → export"
+                },
+                {
+                  "want": "Pick columns",
+                  "how": "[[Configure Layout]]"
+                },
+                {
+                  "want": "People report",
+                  "how": "[[Users]] → [[Manage Users]] → [[Configure Layout]] → export"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Export hours",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open the impacts table",
+                  "text": "[[Impacts]] → [[Manage Impacts]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Filter first",
+                  "text": "Verified only, plus your date range or subgroup",
+                  "screenshot": "Manage Impacts filters"
+                },
+                {
+                  "title": "Choose columns",
+                  "text": "[[Configure Layout]] (top right of the table)",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Export",
+                  "text": "Use the export control. The file downloads as a CSV.",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "statuses",
+              "items": [
+                {
+                  "color": "verified",
+                  "title": "Report this",
+                  "text": "Verified hours"
+                },
+                {
+                  "color": "pending",
+                  "title": "Don't report",
+                  "text": "Pending hours"
+                },
+                {
+                  "color": "disputed",
+                  "title": "Don't report",
+                  "text": "Disputed hours"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "\"GivePulse Hours\" includes everything.",
+                  "text": "Pending and disputed too. Use verified hours."
+                },
+                {
+                  "title": "Parent-group admins can export across subgroups.",
+                  "text": ""
+                },
+                {
+                  "title": "Download only what you need.",
+                  "text": "Especially attachments."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "verify",
+        "edit",
+        "class",
+        "term"
+      ]
+    },
+    {
+      "id": "event",
+      "file": "create-event.html",
+      "title": "Create and publish an event",
+      "lede": "Post a service opportunity so people can register and log hours.",
+      "crumb": "Admin &amp; staff / Events",
+      "search": "Tutorial for USD GivePulse admins and community partners on creating an event: basic info, event type and frequency, affiliate sharing, registration settings, shifts, preview, and publishing.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "15 min"
+        },
+        {
+          "label": "Access",
+          "value": "group admin"
+        },
+        {
+          "label": "Where",
+          "value": "computer or phone browser, not the app"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Manage",
+        "Your group",
+        "Events",
+        "Add Event"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "New event",
+                  "how": "[[Events]] → [[Add Event]]"
+                },
+                {
+                  "want": "Edit, publish, or delete",
+                  "how": "[[Events]] → [[Manage Events]] → [[Actions]]"
+                },
+                {
+                  "want": "Share with a partner",
+                  "how": "Pick the affiliate on the first page"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Create it",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open Add Event",
+                  "text": "[[Events]] → [[Add Event]]",
+                  "screenshot": "Add Event, basic info page"
+                },
+                {
+                  "title": "Basic info",
+                  "text": "Title, short description, cover image, type, frequency, time zone",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Share with affiliates",
+                  "text": "Select partner groups that should also show it",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Additional details",
+                  "text": "Location or virtual link, contact, questions",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Registration",
+                  "text": "Capacity, shifts, and registration settings",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Preview, then publish",
+                  "text": "Check what participants will see first",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "options",
+          "title": "Settings to know",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Setting",
+                "Options"
+              ],
+              "rows": [
+                [
+                  "Type",
+                  "Volunteer, Event, Project, Pledge, Ticketed"
+                ],
+                [
+                  "Frequency",
+                  "Single (one time), Multiple (several dates), Ongoing (no set times)"
+                ],
+                [
+                  "Registration",
+                  "Guest registration, waitlists, allow minors, QR code in confirmation email"
+                ],
+                [
+                  "Shifts",
+                  "Use when people sign up for different times"
+                ],
+                [
+                  "Privacy",
+                  "Events can be private or limited to certain people"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "style": "warn",
+              "title": "Minors",
+              "text": "Only allow minors if your program permits it. They register with a parent or guardian."
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "title": "After publishing",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Manage it",
+                  "text": "[[Events]] → [[Manage Events]] → [[Actions]]: edit, publish, delete, duplicate."
+                },
+                {
+                  "title": "Message registrants",
+                  "text": "From the event dashboard."
+                },
+                {
+                  "title": "Repeating events",
+                  "text": "Duplicate last year's instead of starting over."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "checkin",
+        "roles",
+        "affil",
+        "verify"
+      ]
+    },
+    {
+      "id": "checkin",
+      "file": "check-in.html",
+      "title": "Check volunteers in with kiosk or the mobile app",
+      "lede": "Sign people in at the event so their hours are recorded for you.",
+      "crumb": "Admin &amp; staff / Events",
+      "search": "Tutorial for USD GivePulse admins, check-in attendants, and partner sites on signing volunteers in with web kiosk mode or the GivePulse mobile app, including walk-ins.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "10 min"
+        },
+        {
+          "label": "Access",
+          "value": "admin, Events Manager, Check-in Attendant, or shift leader"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Event dashboard",
+        "Sign Registrants In"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Laptop kiosk",
+                  "how": "[[Sign Registrants In]] → [[Actions]] → [[Activate Kiosk Mode]]"
+                },
+                {
+                  "want": "Phone or tablet",
+                  "how": "GivePulse app → Administrator view → [[Sign-In]]"
+                },
+                {
+                  "want": "Someone didn't register",
+                  "how": "Add them in the app (⋮ menu)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "first",
+          "title": "Before the event",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Check the event's impact settings.",
+                  "text": "Sign-in uses them to set hours. They're only editable in a browser."
+                },
+                {
+                  "title": "Give helpers check-in access.",
+                  "text": "[Check-in Attendant](roles-and-access.html) is enough."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "how",
+          "title": "Check people in",
+          "blocks": [
+            {
+              "type": "tabs",
+              "tabs": [
+                {
+                  "label": "Laptop kiosk",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Open the event dashboard",
+                          "text": "From [[Events]] → [[Manage Events]]",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Start sign-in",
+                          "text": "[[Sign Registrants In]]",
+                          "screenshot": "Sign Registrants In page"
+                        },
+                        {
+                          "title": "Turn on kiosk mode",
+                          "text": "[[Actions]] → [[Activate Kiosk Mode]]",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Let people sign in",
+                          "text": "Search by name, date, or shift",
+                          "screenshot": ""
+                        }
+                      ]
+                    },
+                    {
+                      "type": "note",
+                      "style": "warn",
+                      "title": "Registered people only.",
+                      "text": "Use the app for walk-ins."
+                    }
+                  ]
+                },
+                {
+                  "label": "Mobile app",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Log in to the app",
+                          "text": "USD SSO works in the app",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Switch to Administrator view",
+                          "text": "",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Pick the event",
+                          "text": "From the [[Sign-In]] tab",
+                          "screenshot": "App Sign-In tab"
+                        },
+                        {
+                          "title": "Sign people in",
+                          "text": "Walk-in? Use the ⋮ menu to add them",
+                          "screenshot": ""
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Tablet kiosk",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Open the app in admin mode",
+                          "text": "",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Pick the event",
+                          "text": "",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Turn on kiosk mode",
+                          "text": "Volunteers sign themselves in",
+                          "screenshot": ""
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Signing in records an impact automatically.",
+                  "text": "Less to verify later."
+                },
+                {
+                  "title": "Clock in and out works too.",
+                  "text": "For shifts where hours vary."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "event",
+        "roles",
+        "addfor",
+        "verify"
+      ]
+    },
+    {
+      "id": "affil",
+      "file": "subgroups-and-affiliates.html",
+      "title": "Subgroups vs. affiliates at USD",
+      "lede": "Connect your group with campus units and community partners the right way.",
+      "crumb": "Admin &amp; staff / Network",
+      "search": "Tutorial for USD GivePulse admins on when to use a subgroup versus an affiliate, how to add and approve affiliations, set display options, and message all partners.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "10 min"
+        },
+        {
+          "label": "Access",
+          "value": "group admin"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Manage",
+        "Your group",
+        "Network",
+        "Manage Affiliations"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Add a partner",
+                  "how": "[[Network]] → [[Manage Affiliations]] → [[Actions]] → [[Add Affiliation]]"
+                },
+                {
+                  "want": "Approve a request",
+                  "how": "Pending row → approve or reject"
+                },
+                {
+                  "want": "Message all partners",
+                  "how": "[[Manage Affiliations]] → [[Actions]] → [[Message Affiliations]]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "which",
+          "title": "Which one do I need?",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "You need",
+                "Use",
+                "What it means"
+              ],
+              "rows": [
+                [
+                  "A partner's events shown on a USD page",
+                  "Affiliate",
+                  "Both groups stay separate"
+                ],
+                [
+                  "A campus unit under a parent group",
+                  "Subgroup",
+                  "Parent admins manage it; data rolls up"
+                ],
+                [
+                  "A partner for one program only",
+                  "Affiliate that subgroup",
+                  "Affiliations don't roll up or down"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "add",
+          "title": "Add an affiliate",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open affiliations",
+                  "text": "[[Network]] → [[Manage Affiliations]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Start a request",
+                  "text": "[[Actions]] → [[Add Affiliation]]",
+                  "screenshot": "Add Affiliation search"
+                },
+                {
+                  "title": "Find the group",
+                  "text": "Search by name; filter by city or state",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Send it",
+                  "text": "Click [[Affiliate]] next to the right group",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Set display options",
+                  "text": "Choose whose events show on whose page",
+                  "screenshot": ""
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "The other group approves or declines. Check back in [[Manage Affiliations]]."
+            },
+            {
+              "type": "note",
+              "style": "warn",
+              "title": "Admin privileges",
+              "text": "Only give a partner admin rights over your group if USD has agreed to it."
+            }
+          ]
+        },
+        {
+          "id": "sub",
+          "title": "Add a subgroup",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open the parent group's dashboard",
+                  "text": "",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Add it",
+                  "text": "[[Network]] → [[Add Subgroup]]",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "title": "USD partner check",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Correct partner name?",
+                  "text": ""
+                },
+                {
+                  "title": "Who owns the opportunities?",
+                  "text": ""
+                },
+                {
+                  "title": "Parent group or one subgroup?",
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "join",
+        "event",
+        "roles",
+        "export"
+      ]
+    },
+    {
+      "id": "log",
+      "file": "log-an-impact.html",
+      "title": "Log an impact",
+      "lede": "Record your service hours so they count.",
+      "crumb": "Students / Impacts",
+      "search": "Tutorial for USD students on logging an impact in GivePulse: Add Impact, choose the group or class, enter hours, share with groups and courses, add a reflection, and get it verified.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "5 min"
+        },
+        {
+          "label": "Login",
+          "value": "USD SSO"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Your profile",
+        "Add Impact"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Log hours",
+                  "how": "[[Add Impact]] → pick where you served"
+                },
+                {
+                  "want": "For a class",
+                  "how": "Answer \"Is this for a course?\" → pick it"
+                },
+                {
+                  "want": "Can't find the group",
+                  "how": "[[None of these]] → type the name"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "before",
+          "title": "Before you start",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Join your program's group.",
+                  "text": "You can only share impacts with groups you've joined."
+                },
+                {
+                  "title": "Know who will verify it.",
+                  "text": "Every impact needs a verifier."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Log it",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Start",
+                  "text": "Your profile → [[Add Impact]]",
+                  "screenshot": "Add Impact button"
+                },
+                {
+                  "title": "Pick where you served",
+                  "text": "Your registration, group, or class",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Add the details",
+                  "text": "Date, time, and hours",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Share it",
+                  "text": "Select your program group and course",
+                  "screenshot": "Share section"
+                },
+                {
+                  "title": "Reflect",
+                  "text": "Answer any questions or reflections",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Submit",
+                  "text": "[[Add Impact]]",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "after",
+          "title": "What happens next",
+          "blocks": [
+            {
+              "type": "statuses",
+              "items": [
+                {
+                  "color": "pending",
+                  "title": "Pending",
+                  "text": "Waiting for your verifier"
+                },
+                {
+                  "color": "verified",
+                  "title": "Verified",
+                  "text": "Counts toward your hours"
+                },
+                {
+                  "color": "disputed",
+                  "title": "Disputed",
+                  "text": "Talk to your verifier"
+                }
+              ]
+            },
+            {
+              "type": "hint",
+              "text": "Check status anytime: [[My Activity]] → [[Impacts]]."
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Private group or event?",
+                  "text": "The impact can't be made public."
+                },
+                {
+                  "title": "Logged it wrong?",
+                  "text": "[Fix it](fix-an-impact.html) instead of logging it twice."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "timesheet",
+        "course",
+        "fix",
+        "transcript"
+      ]
+    },
+    {
+      "id": "timesheet",
+      "file": "log-a-timesheet.html",
+      "title": "Log a timesheet",
+      "lede": "Log several dates of service in one submission.",
+      "crumb": "Students / Impacts",
+      "search": "Tutorial for USD students, including College Corps fellows, on recording a GivePulse timesheet: Switch to Timesheet, add dated rows, set a verifier, save drafts, and submit.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "5 min"
+        },
+        {
+          "label": "Login",
+          "value": "USD SSO"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Add Impact",
+        "Switch to Timesheet"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "New timesheet",
+                  "how": "[[Add Impact]] → [[Switch to Timesheet]]"
+                },
+                {
+                  "want": "Not done yet",
+                  "how": "Save it as a draft"
+                },
+                {
+                  "want": "See your timesheets",
+                  "how": "[[My Activity]] → [[Impacts]] → [[Timesheet]]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Log it",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Start an impact",
+                  "text": "From your dashboard, group, or event",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Switch modes",
+                  "text": "[[Switch to Timesheet]]",
+                  "screenshot": "Switch to Timesheet link"
+                },
+                {
+                  "title": "Name it",
+                  "text": "A clear title, such as the pay period",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Add each date",
+                  "text": "Date, times, and what you did",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Set your verifier",
+                  "text": "Pick from the list or type their name",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Submit or save a draft",
+                  "text": "",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Each row can be 24 hours at most.",
+                  "text": ""
+                },
+                {
+                  "title": "One disputed row disputes the whole timesheet.",
+                  "text": "Double-check before submitting."
+                },
+                {
+                  "title": "Drafts aren't submitted.",
+                  "text": "Submit when the period is done."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "log",
+        "fix",
+        "transcript",
+        "course"
+      ]
+    },
+    {
+      "id": "course",
+      "file": "log-course-hours.html",
+      "title": "Log hours for a C or PS course",
+      "lede": "Make sure your service counts for your class.",
+      "crumb": "Students / Courses",
+      "search": "Tutorial for USD students in Community Engagement (C) or Public Service (PS) designated courses on attaching impacts to the right course in GivePulse.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "3 min"
+        },
+        {
+          "label": "Login",
+          "value": "USD SSO"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Add Impact",
+        "Is this for a course?",
+        "Your course"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Log course hours",
+                  "how": "[[Add Impact]] → \"Is this for a course?\" → Yes"
+                },
+                {
+                  "want": "Wrong course listed",
+                  "how": "Remove it with the [[×]]"
+                },
+                {
+                  "want": "Coming from Canvas",
+                  "how": "[Use the GivePulse link in your course](canvas.html)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Log it",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Start an impact",
+                  "text": "[[Add Impact]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Answer the course question",
+                  "text": "Choose [[Yes]]",
+                  "screenshot": "Course engagement section"
+                },
+                {
+                  "title": "Pick your course",
+                  "text": "From your active courses",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Finish the impact",
+                  "text": "Hours, details, reflection, then submit",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "You only see the question with an active course.",
+                  "text": "Course missing? Ask your instructor."
+                },
+                {
+                  "title": "Pick only the course it's for.",
+                  "text": "Remove any extra."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "log",
+        "canvas",
+        "fix",
+        "transcript"
+      ]
+    },
+    {
+      "id": "fix",
+      "file": "fix-an-impact.html",
+      "title": "Fix an impact logged to the wrong group",
+      "lede": "Correct a mistake in an impact you already submitted.",
+      "crumb": "Students / Impacts",
+      "search": "Tutorial for USD students on finding, updating, or deleting an impact they logged in GivePulse, and resending a verification request.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "3 min"
+        },
+        {
+          "label": "Login",
+          "value": "USD SSO"
+        }
+      ],
+      "todo": [
+        "Mulvaney staff: confirm the exact steps to move an impact to another group (the USD notes stop mid-step)."
+      ],
+      "path": [
+        "My Activity",
+        "Impacts"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Find your impact",
+                  "how": "[[My Activity]] → [[Impacts]]"
+                },
+                {
+                  "want": "Change it",
+                  "how": "Its dropdown → update the impact"
+                },
+                {
+                  "want": "Verifier hasn't responded",
+                  "how": "Resend the verification request"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Fix it",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open your impacts",
+                  "text": "[[My Activity]] → [[Impacts]]",
+                  "screenshot": "My impacts list"
+                },
+                {
+                  "title": "Find the wrong one",
+                  "text": "Check the status: pending or verified",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Update it",
+                  "text": "Use its dropdown to change the group or details",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Save your changes",
+                  "text": "",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Don't log it again.",
+                  "text": "A second copy is a duplicate."
+                },
+                {
+                  "title": "No longer needed?",
+                  "text": "You can delete your own impact."
+                },
+                {
+                  "title": "Stuck?",
+                  "text": "Ask your program admin to [edit it](edit-impact.html)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "log",
+        "timesheet",
+        "course",
+        "transcript"
+      ]
+    },
+    {
+      "id": "transcript",
+      "file": "hours-transcript.html",
+      "title": "Download your hours transcript",
+      "lede": "Get proof of your verified service hours.",
+      "crumb": "Students / Records",
+      "search": "Tutorial for USD students on downloading a GivePulse impact summary transcript and a certificate of engagement, and keeping records after graduation.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "3 min"
+        },
+        {
+          "label": "Login",
+          "value": "USD SSO"
+        }
+      ],
+      "todo": [
+        "Mulvaney staff: add the exact menu path to the Impact Summary."
+      ],
+      "path": [
+        "My Activity",
+        "Impacts"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "One impact",
+                  "how": "[[My Activity]] → [[Impacts]] → [[download]]"
+                },
+                {
+                  "want": "All your hours",
+                  "how": "Your Impact Summary (PDF)"
+                },
+                {
+                  "want": "Leaving USD",
+                  "how": "Keep your profile before SSO ends"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "which",
+          "title": "Which one do I need?",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": [
+                "Document",
+                "Shows",
+                "Good for"
+              ],
+              "rows": [
+                [
+                  "Impact Summary",
+                  "All verified impacts, badges, and points, by organization",
+                  "Scholarships, applications"
+                ],
+                [
+                  "Certificate of Engagement",
+                  "One verified impact",
+                  "Proof for a single activity"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Download a certificate",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open your impacts",
+                  "text": "[[My Activity]] → [[Impacts]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Find the impact",
+                  "text": "It must be verified",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Download",
+                  "text": "Click [[download]] next to it",
+                  "screenshot": "Download link next to an impact"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Only verified hours appear.",
+                  "text": "Pending ones don't count yet."
+                },
+                {
+                  "title": "Graduating?",
+                  "text": "Keep your GivePulse profile active before you lose USD SSO."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "log",
+        "timesheet",
+        "fix",
+        "course"
+      ]
+    },
+    {
+      "id": "class",
+      "file": "class-page.html",
+      "title": "Find and manage your class page",
+      "lede": "See your students' course hours and reflections in one place.",
+      "crumb": "Faculty / Courses",
+      "search": "Tutorial for USD faculty teaching C or PS courses on finding their GivePulse class page, managing users and impacts, adding a community partner, and cloning classes.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "10 min"
+        },
+        {
+          "label": "Login",
+          "value": "USD SSO"
+        }
+      ],
+      "todo": [
+        "Mulvaney staff: who creates USD class pages, and who verifies course impacts."
+      ],
+      "path": [
+        "My Activity",
+        "Classes",
+        "Your course",
+        "Manage"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Find your class",
+                  "how": "[[My Activity]] → [[Classes]]"
+                },
+                {
+                  "want": "See student hours",
+                  "how": "Class dashboard → [[Impacts]]"
+                },
+                {
+                  "want": "Bring in a partner",
+                  "how": "Add them as an admin or viewer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Open your class",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Log in with USD SSO",
+                  "text": "",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Find the class",
+                  "text": "[[My Activity]] → [[Classes]]",
+                  "screenshot": "Classes list"
+                },
+                {
+                  "title": "Open its dashboard",
+                  "text": "[[Manage]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Review",
+                  "text": "[[Users]] for the roster, [[Impacts]] for hours",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "more",
+          "title": "What you can do",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Verify student hours.",
+                  "text": "[Same steps as admins](verify-impacts.html)."
+                },
+                {
+                  "title": "Add a community partner.",
+                  "text": "As an admin or viewer, so they can see students' work."
+                },
+                {
+                  "title": "Export hours.",
+                  "text": "[Export a CSV](export-hours.html) for grading."
+                },
+                {
+                  "title": "Teaching it again?",
+                  "text": "Clone the class from [[Academia]] → [[Manage Classes]]."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "admins",
+          "title": "For Mulvaney admins: create a class",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Open the USD or subgroup dashboard",
+                  "text": "",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Add it",
+                  "text": "[[Academia]] → [[Add Class]]",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Fill in basic info",
+                  "text": "Name, admin, instructor, privacy",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Save",
+                  "text": "It publishes under the group's Classes tab",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "canvas",
+        "term",
+        "export",
+        "verify"
+      ]
+    },
+    {
+      "id": "term",
+      "file": "close-a-term.html",
+      "title": "Close a class at the end of the term",
+      "lede": "Close finished classes so the data is preserved and new terms stay clean.",
+      "crumb": "Faculty / Courses",
+      "search": "Tutorial for USD GivePulse admins and faculty on closing a term or a single class at semester end, and reopening it if needed.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "3 min"
+        },
+        {
+          "label": "Access",
+          "value": "class or group admin"
+        }
+      ],
+      "todo": [],
+      "path": [
+        "Group dashboard",
+        "Academia",
+        "Terms"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "Close a whole term",
+                  "how": "[[Academia]] → [[Terms]]"
+                },
+                {
+                  "want": "Close one class",
+                  "how": "[[Academia]] → [[Manage Classes]] → [[Close, Mark as Completed]]"
+                },
+                {
+                  "want": "Reopen",
+                  "how": "Same place"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Close it",
+          "blocks": [
+            {
+              "type": "tabs",
+              "tabs": [
+                {
+                  "label": "One class",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Open classes",
+                          "text": "[[Academia]] → [[Manage Classes]]",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Close it",
+                          "text": "[[Close, Mark as Completed]]",
+                          "screenshot": "Manage Classes actions"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Whole term",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Open terms",
+                          "text": "[[Academia]] → [[Terms]]",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Close the term",
+                          "text": "All its classes close with it",
+                          "screenshot": ""
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Students keep their records.",
+                  "text": "They still see the class and their impacts."
+                },
+                {
+                  "title": "Closed classes leave \"Is this for a course?\"",
+                  "text": "Only active classes appear there."
+                },
+                {
+                  "title": "Verify first.",
+                  "text": "Clear pending hours before closing."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "class",
+        "export",
+        "verify",
+        "canvas"
+      ]
+    },
+    {
+      "id": "join",
+      "file": "affiliate-with-usd.html",
+      "title": "Affiliate your organization with USD",
+      "lede": "Get your organization on GivePulse and connected to USD students.",
+      "crumb": "Community partners / Getting started",
+      "search": "Tutorial for community partners on creating or claiming a GivePulse group and requesting to affiliate with the University of San Diego Mulvaney Center.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "15 min"
+        },
+        {
+          "label": "Login",
+          "value": "your own GivePulse account"
+        }
+      ],
+      "todo": [
+        "Mulvaney staff: add USD's partner join link and which USD group partners should affiliate with."
+      ],
+      "path": [
+        "Your group",
+        "USD's page",
+        "Affiliate"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "No group yet",
+                  "how": "Search first, then create one"
+                },
+                {
+                  "want": "Connect to USD",
+                  "how": "USD's group page → [[Affiliate]]"
+                },
+                {
+                  "want": "Check status",
+                  "how": "[[Network]] → [[Manage Affiliations]]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "group",
+          "title": "1. Set up your group",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Search for your organization",
+                  "text": "It may already exist. Check the ZIP code.",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Already there?",
+                  "text": "Join it, or ask its admin for access",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Not there?",
+                  "text": "Create a group. You become its admin.",
+                  "screenshot": "Create Group page"
+                },
+                {
+                  "title": "Fill out your profile",
+                  "text": "Mission, location, contact info",
+                  "screenshot": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "affiliate",
+          "title": "2. Affiliate with USD",
+          "blocks": [
+            {
+              "type": "steps",
+              "steps": [
+                {
+                  "title": "Go to USD's group page",
+                  "text": "While logged in as your group's admin",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Click Affiliate",
+                  "text": "Next to the group photo",
+                  "screenshot": "Affiliate button on a group page"
+                },
+                {
+                  "title": "Choose your group",
+                  "text": "If you manage more than one",
+                  "screenshot": ""
+                },
+                {
+                  "title": "Submit",
+                  "text": "USD reviews and approves it",
+                  "screenshot": ""
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "style": "tip",
+              "title": "After approval",
+              "text": "Your events can show on USD's page, and you can verify student hours."
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Use your own login.",
+                  "text": "USD SSO is for USD students and staff."
+                },
+                {
+                  "title": "Check your spam folder.",
+                  "text": "For GivePulse emails."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "pverify",
+        "event",
+        "checkin",
+        "affil"
+      ]
+    },
+    {
+      "id": "pverify",
+      "file": "partner-verify-hours.html",
+      "title": "Verify student hours as a site supervisor",
+      "lede": "Confirm the hours USD students served at your site.",
+      "crumb": "Community partners / Impacts",
+      "search": "Tutorial for community partner site supervisors on verifying or disputing USD student impacts from email or the group dashboard, including timesheets.",
+      "facts": [
+        {
+          "label": "Time",
+          "value": "5 min"
+        },
+        {
+          "label": "Login",
+          "value": "your own GivePulse account"
+        }
+      ],
+      "todo": [
+        "Mulvaney staff: who partners should contact about hours they can't confirm."
+      ],
+      "path": [
+        "Email link",
+        "or",
+        "Manage Impacts"
+      ],
+      "sections": [
+        {
+          "id": "glance",
+          "title": "At a glance",
+          "blocks": [
+            {
+              "type": "glance",
+              "rows": [
+                {
+                  "want": "From email",
+                  "how": "Open the verification email → verify or dispute"
+                },
+                {
+                  "want": "From GivePulse",
+                  "how": "[[Manage]] → [[Your group]] → [[Impacts]] → [[Manage Impacts]]"
+                },
+                {
+                  "want": "Not your student",
+                  "how": "Dispute it"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "Verify",
+          "blocks": [
+            {
+              "type": "tabs",
+              "tabs": [
+                {
+                  "label": "From email",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Open the email",
+                          "text": "GivePulse sends one per impact",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Check the details",
+                          "text": "Date, hours, and what they did",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Verify or dispute",
+                          "text": "Use the links in the email",
+                          "screenshot": ""
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "From GivePulse",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Open your impacts",
+                          "text": "[[Manage]] → [[Your group]] → [[Impacts]] → [[Manage Impacts]]",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Check each one",
+                          "text": "Date, hours, and activity",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Verify",
+                          "text": "[[Actions]] → [[Verify]], or select several → [[Bulk Actions]] → [[Verify Selected]]",
+                          "screenshot": ""
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Timesheets",
+                  "role": null,
+                  "blocks": [
+                    {
+                      "type": "steps",
+                      "steps": [
+                        {
+                          "title": "Open timesheets",
+                          "text": "[[Manage Impacts]] → [[Timesheets]]",
+                          "screenshot": ""
+                        },
+                        {
+                          "title": "Verify",
+                          "text": "[[Actions]] → [[Verify]]",
+                          "screenshot": ""
+                        }
+                      ]
+                    },
+                    {
+                      "type": "note",
+                      "style": "warn",
+                      "title": "Disputing one row disputes the whole timesheet.",
+                      "text": ""
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "know",
+          "title": "Good to know",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                {
+                  "title": "Only verify hours you can confirm.",
+                  "text": ""
+                },
+                {
+                  "title": "Hours look wrong?",
+                  "text": "Ask the student to fix and resubmit."
+                },
+                {
+                  "title": "Verify regularly.",
+                  "text": "Students may need hours for deadlines."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "related": [
+        "join",
+        "checkin",
+        "event",
+        "verify"
+      ]
+    }
+  ]
+}

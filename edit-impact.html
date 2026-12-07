@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit or correct an impact <c2><b7> USD GivePulse Training</title>
+<meta name="claude:search" content="Tutorial for USD GivePulse admins on editing an impact record: open Manage Impacts, use Actions then Edit, update fields, and save with Update Impact. Covers when to edit versus send back.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="index.html">GivePulse Training <span>USD Mulvaney Center</span></a>
+    <div class="search">
+      <label for="q" class="sr">Search USD GivePulse training</label>
+      <input id="q" type="search" placeholder="Search training, e.g. timesheet" autocomplete="off" aria-controls="results">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="viewing" id="viewing"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#glance">At a glance</a></li><li><a href="#steps">Edit an impact</a></li><li><a href="#choose">Edit, send back, or dispute?</a></li><li><a href="#know">Good to know</a></li><li><a href="#related">Related tutorials</a></li></ol></nav>
+  <main>
+<p class="crumb"><a href="index.html">Home</a> / Admin &amp; staff / Impacts</p>
+<h1>Edit or correct an impact</h1>
+<p class="lede">Fix a wrong date, hours, verifier, or sharing setting before you verify.</p>
+<div class="facts"><span><b>Time:</b> 5 min</span><span><b>Access:</b> group admin</span></div>
+<aside class="prog-note" id="prog-note" aria-live="polite" hidden></aside>
+<div class="path"><p class="path-label">Start here</p><ol><li><span class="btnlike">Manage</span></li><li><span class="btnlike">Your group</span></li><li><span class="btnlike">Impacts</span></li><li><span class="btnlike final">Manage Impacts</span></li></ol></div>
+<section id="glance">
+<h2>At a glance</h2>
+<ul class="glance"><li><span class="want">Edit an impact</span><span><span class="ui">Actions</span> → <span class="ui">Edit</span> → <span class="ui">Update Impact</span></span></li><li><span class="want">The person should fix it</span><span>Resend the verification request instead</span></li><li><span class="want">It never happened</span><span>Dispute it, don't edit it</span></li></ul>
+</section>
+<section id="steps">
+<h2>Edit an impact</h2>
+<ol class="steps"><li><h3>Open the impacts table</h3><p><span class="ui">Impacts</span> → <span class="ui">Manage Impacts</span></p><div class="shot">Screenshot: Manage Impacts table</div></li><li><h3>Find the record</h3><p>Filter by person, date, or status</p></li><li><h3>Open the editor</h3><p><span class="ui">Actions</span> → <span class="ui">Edit</span></p><div class="shot">Screenshot: Actions menu with Edit</div></li><li><h3>Change what's wrong</h3><p>Verifier, date and time, hours, or sharing settings</p></li><li><h3>Save</h3><p><span class="ui">Update Impact</span>, then <a href="verify-impacts.html">verify it</a> if it's now accurate</p></li></ol>
+</section>
+<section id="choose">
+<h2>Edit, send back, or dispute?</h2>
+<div class="scroll"><table class="tbl"><thead><tr><th>Situation</th><th>Do this</th></tr></thead><tbody><tr><td>You know the correct info</td><td>Edit it</td></tr><tr><td>Only the person knows the right info</td><td>Resend the verification request</td></tr><tr><td>The service didn't happen</td><td>Dispute it</td></tr></tbody></table></div>
+<div class="note todo"><b>USD rule to confirm.</b><p>Mulvaney staff: when admins should edit vs. send back.</p></div>
+</section>
+<section id="know">
+<h2>Good to know</h2>
+<ol class="mistakes"><li><b>Never add a second impact to fix one.</b> It creates a duplicate in USD's data.</li><li><b>Don't verify to fix mistakes.</b> Correct first, then verify.</li></ol>
+</section>
+<section id="related"><h2>Related tutorials</h2><ul class="related" id="related-list"></ul><footer>Questions? Contact the USD GivePulse support team (add office hours and email here).</footer></section>
+  </main>
+</div>
+
+<script src="catalog.js"></script>
+<script>
+  initTutorial('edit', ['verify','addfor','export','fix']);
+</script>
+</body>
+</html>

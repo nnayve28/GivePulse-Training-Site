@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find and manage your class page <c2><b7> USD GivePulse Training</title>
+<meta name="claude:search" content="Tutorial for USD faculty teaching C or PS courses on finding their GivePulse class page, managing users and impacts, adding a community partner, and cloning classes.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="index.html">GivePulse Training <span>USD Mulvaney Center</span></a>
+    <div class="search">
+      <label for="q" class="sr">Search USD GivePulse training</label>
+      <input id="q" type="search" placeholder="Search training, e.g. timesheet" autocomplete="off" aria-controls="results">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="viewing" id="viewing"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#glance">At a glance</a></li><li><a href="#steps">Open your class</a></li><li><a href="#more">What you can do</a></li><li><a href="#admins">For Mulvaney admins: create a class</a></li><li><a href="#related">Related tutorials</a></li></ol></nav>
+  <main>
+<p class="crumb"><a href="index.html">Home</a> / Faculty / Courses</p>
+<h1>Find and manage your class page</h1>
+<p class="lede">See your students' course hours and reflections in one place.</p>
+<div class="facts"><span><b>Time:</b> 10 min</span><span><b>Login:</b> USD SSO</span></div>
+<aside class="prog-note" id="prog-note" aria-live="polite" hidden></aside>
+<div class="note todo"><b>USD rule to confirm.</b><p>Mulvaney staff: who creates USD class pages, and who verifies course impacts.</p></div>
+<div class="path"><p class="path-label">Start here</p><ol><li><span class="btnlike">My Activity</span></li><li><span class="btnlike">Classes</span></li><li><span class="btnlike">Your course</span></li><li><span class="btnlike final">Manage</span></li></ol></div>
+<section id="glance">
+<h2>At a glance</h2>
+<ul class="glance"><li><span class="want">Find your class</span><span><span class="ui">My Activity</span> → <span class="ui">Classes</span></span></li><li><span class="want">See student hours</span><span>Class dashboard → <span class="ui">Impacts</span></span></li><li><span class="want">Bring in a partner</span><span>Add them as an admin or viewer</span></li></ul>
+</section>
+<section id="steps">
+<h2>Open your class</h2>
+<ol class="steps"><li><h3>Log in with USD SSO</h3><p></p></li><li><h3>Find the class</h3><p><span class="ui">My Activity</span> → <span class="ui">Classes</span></p><div class="shot">Screenshot: Classes list</div></li><li><h3>Open its dashboard</h3><p><span class="ui">Manage</span></p></li><li><h3>Review</h3><p><span class="ui">Users</span> for the roster, <span class="ui">Impacts</span> for hours</p></li></ol>
+</section>
+<section id="more">
+<h2>What you can do</h2>
+<ol class="mistakes"><li><b>Verify student hours.</b> <a href="verify-impacts.html">Same steps as admins</a>.</li><li><b>Add a community partner.</b> As an admin or viewer, so they can see students' work.</li><li><b>Export hours.</b> <a href="export-hours.html">Export a CSV</a> for grading.</li><li><b>Teaching it again?</b> Clone the class from <span class="ui">Academia</span> → <span class="ui">Manage Classes</span>.</li></ol>
+</section>
+<section id="admins">
+<h2>For Mulvaney admins: create a class</h2>
+<ol class="steps"><li><h3>Open the USD or subgroup dashboard</h3><p></p></li><li><h3>Add it</h3><p><span class="ui">Academia</span> → <span class="ui">Add Class</span></p></li><li><h3>Fill in basic info</h3><p>Name, admin, instructor, privacy</p></li><li><h3>Save</h3><p>It publishes under the group's Classes tab</p></li></ol>
+</section>
+<section id="related"><h2>Related tutorials</h2><ul class="related" id="related-list"></ul><footer>Questions? Contact the USD GivePulse support team (add office hours and email here).</footer></section>
+  </main>
+</div>
+
+<script src="catalog.js"></script>
+<script>
+  initTutorial('class', ['canvas','term','export','verify']);
+</script>
+</body>
+</html>

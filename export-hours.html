@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export verified hours for reports <c2><b7> USD GivePulse Training</title>
+<meta name="claude:search" content="Tutorial for USD GivePulse admins and faculty on exporting impact and user data to CSV, filtering to verified hours, and choosing columns with Configure Layout.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="index.html">GivePulse Training <span>USD Mulvaney Center</span></a>
+    <div class="search">
+      <label for="q" class="sr">Search USD GivePulse training</label>
+      <input id="q" type="search" placeholder="Search training, e.g. timesheet" autocomplete="off" aria-controls="results">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+    <div class="viewing" id="viewing"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#glance">At a glance</a></li><li><a href="#steps">Export hours</a></li><li><a href="#know">Good to know</a></li><li><a href="#related">Related tutorials</a></li></ol></nav>
+  <main>
+<p class="crumb"><a href="index.html">Home</a> / Admin &amp; staff / Reporting</p>
+<h1>Export verified hours for reports</h1>
+<p class="lede">Pull a clean CSV of verified hours for USD reporting.</p>
+<div class="facts"><span><b>Time:</b> 5 min</span><span><b>Access:</b> group or class admin</span></div>
+<aside class="prog-note" id="prog-note" aria-live="polite" hidden></aside>
+<div class="path"><p class="path-label">Start here</p><ol><li><span class="btnlike">Manage</span></li><li><span class="btnlike">Your group</span></li><li><span class="btnlike">Impacts</span></li><li><span class="btnlike final">Manage Impacts</span></li></ol></div>
+<section id="glance">
+<h2>At a glance</h2>
+<ul class="glance"><li><span class="want">Hours report</span><span>Filter <span class="ui">Manage Impacts</span> to verified → export</span></li><li><span class="want">Pick columns</span><span><span class="ui">Configure Layout</span></span></li><li><span class="want">People report</span><span><span class="ui">Users</span> → <span class="ui">Manage Users</span> → <span class="ui">Configure Layout</span> → export</span></li></ul>
+</section>
+<section id="steps">
+<h2>Export hours</h2>
+<ol class="steps"><li><h3>Open the impacts table</h3><p><span class="ui">Impacts</span> → <span class="ui">Manage Impacts</span></p></li><li><h3>Filter first</h3><p>Verified only, plus your date range or subgroup</p><div class="shot">Screenshot: Manage Impacts filters</div></li><li><h3>Choose columns</h3><p><span class="ui">Configure Layout</span> (top right of the table)</p></li><li><h3>Export</h3><p>Use the export control. The file downloads as a CSV.</p></li></ol>
+</section>
+<section id="know">
+<h2>Good to know</h2>
+<div class="statuses"><div class="status s-verified"><b>Report this</b><span>Verified hours</span></div><div class="status s-pending"><b>Don't report</b><span>Pending hours</span></div><div class="status s-disputed"><b>Don't report</b><span>Disputed hours</span></div></div>
+<ol class="mistakes"><li><b>"GivePulse Hours" includes everything.</b> Pending and disputed too. Use verified hours.</li><li><b>Parent-group admins can export across subgroups.</b> </li><li><b>Download only what you need.</b> Especially attachments.</li></ol>
+</section>
+<section id="related"><h2>Related tutorials</h2><ul class="related" id="related-list"></ul><footer>Questions? Contact the USD GivePulse support team (add office hours and email here).</footer></section>
+  </main>
+</div>
+
+<script src="catalog.js"></script>
+<script>
+  initTutorial('export', ['verify','edit','class','term']);
+</script>
+</body>
+</html>

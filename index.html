@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GivePulse Training · USD Mulvaney Center</title>
+<meta name="claude:search" content="Home page of a GivePulse training site for the USD Mulvaney Center. Visitors choose their role and program once, then see the tutorials that apply to them, followed by a full library of training, quiz materials and videos. Navy and blue help-center style with site-wide search. Also known as a knowledge base or training hub.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
+<link rel="stylesheet" href="site.css">
+<style>
+  /* Home page only */
+  .home{max-width:1080px;margin:0 auto;padding:2.5rem 1.25rem 5rem}
+  .home h1{max-width:20ch}
+  .home section{padding-top:4rem;scroll-margin-top:5rem}
+  .step-title{display:flex;align-items:baseline;gap:.6rem;margin-bottom:.25rem}
+  .step-n{font-family:var(--display);font-weight:700;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--ink);color:#fff;display:inline-grid;place-items:center;flex:none;font-size:.95rem}
+  .hint{color:var(--ink-2);margin:.25rem 0 1rem}
+
+  .role-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
+  @media (max-width:900px){.role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:520px){.role-grid{grid-template-columns:1fr}}
+  .role-opt{position:relative;display:block;cursor:pointer}
+  .role-opt input{position:absolute;opacity:0;inset:0;cursor:pointer}
+  .role-opt span{display:block;height:100%;background:var(--white);border:2px solid var(--line);border-radius:var(--radius-m);padding:1rem 1.1rem}
+  .role-opt b{display:block;font-family:var(--display);font-size:1.2rem;margin-bottom:.2rem}
+  .role-opt small{color:var(--ink-2);font-size:.95rem;line-height:1.4;display:block}
+  .role-opt:hover span{border-color:#9DBCDD}
+  .role-opt input:checked+span{border-color:var(--tile);background:var(--sky);box-shadow:inset 0 0 0 1px var(--tile)}
+  .role-opt input:focus-visible+span{outline:3px solid var(--tile);outline-offset:2px}
+
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{position:relative;cursor:pointer}
+  .chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+  .chip span{display:inline-block;padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--white);font-size:.98rem}
+  .chip input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+  .chip input:focus-visible+span{outline:3px solid var(--tile);outline-offset:2px}
+  .share{margin-top:1rem;display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;color:var(--ink-2);font-size:.95rem}
+  .share button{font:inherit;font-size:.95rem;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-s);padding:.4rem .8rem;cursor:pointer;color:var(--ink)}
+  .share button:hover{border-color:var(--tile)}
+
+  .yours-head{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+  .tut-list{list-style:none;margin:.75rem 0 0;padding:0;border-top:1px solid var(--line)}
+  .tut-list li{border-bottom:1px solid var(--line)}
+  .tut-list a,.tut-list .none{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem .25rem;text-decoration:none;color:var(--ink)}
+  .tut-list a{font-weight:700}
+  .tut-list a:hover{color:var(--tile-dark)}
+  .tut-list .none{color:var(--ink-2)}
+  .tut-list .for{font-size:.85rem;color:var(--ink-2);font-weight:400}
+  .empty-yours{background:var(--white);border:1px dashed #B9C8D8;border-radius:var(--radius-m);padding:1.25rem;color:var(--ink-2)}
+
+  .library{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2.5rem;margin-top:1rem}
+  @media (max-width:700px){.library{grid-template-columns:1fr}}
+  .library h3{padding-bottom:.4rem;border-bottom:2px solid var(--ink)}
+  .library .tut-list{border-top:0;margin-top:0}
+  .library .tut-list a,.library .tut-list .none{padding:.6rem .1rem;font-size:.98rem}
+
+  .later{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}
+  @media (max-width:700px){.later{grid-template-columns:1fr}}
+  .later div{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-m);padding:1.1rem 1.25rem}
+  .later p{margin:.35rem 0 0;color:var(--ink-2)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="site-name" href="index.html">GivePulse Training <span>USD Mulvaney Center</span></a>
+    <div class="search">
+      <label for="q" class="sr">Search USD GivePulse training</label>
+      <input id="q" type="search" placeholder="Search training, e.g. timesheet" autocomplete="off" aria-controls="results">
+      <ul id="results" class="results" role="listbox" hidden></ul>
+    </div>
+  </div>
+</header>
+
+<main class="home">
+  <h1>GivePulse training for the Mulvaney Center</h1>
+  <p class="lede">Guides for logging, verifying, and reporting community engagement at USD.</p>
+
+  <section id="choose">
+    <h2 class="step-title"><span class="step-n">1</span>Who are you?</h2>
+    <div class="role-grid" role="radiogroup" aria-label="Your role">
+      <label class="role-opt"><input type="radio" name="role" value="admin"><span><b>Admin &amp; staff</b><small>Staff, coordinators, and group admins</small></span></label>
+      <label class="role-opt"><input type="radio" name="role" value="student"><span><b>Student</b><small>Fellows, tutors, and course students</small></span></label>
+      <label class="role-opt"><input type="radio" name="role" value="faculty"><span><b>Faculty</b><small>C and PS course instructors</small></span></label>
+      <label class="role-opt"><input type="radio" name="role" value="partner"><span><b>Community partner</b><small>Organizations hosting USD students</small></span></label>
+    </div>
+
+    <h2 class="step-title" style="margin-top:2rem"><span class="step-n">2</span>Which program are you part of?</h2>
+    <p class="hint">Optional</p>
+    <div class="chips" id="chips" role="radiogroup" aria-label="Your program"></div>
+
+    <div class="share">
+      <button type="button" id="copy">Copy a link with these settings</button>
+      <span id="copied" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <section id="yours">
+    <div class="yours-head">
+      <h2 id="yours-title">Your training</h2>
+    </div>
+    <aside class="prog-note" id="prog-note" aria-live="polite" hidden></aside>
+    <div id="yours-list"></div>
+  </section>
+
+  <section id="all">
+    <h2>All training</h2>
+    <div class="library" id="library"></div>
+  </section>
+
+  <section id="more">
+    <h2>Quizzes and videos</h2>
+    <div class="later">
+      <div><h3>Quiz materials</h3><p>Practice quizzes on key topics. Coming soon.</p></div>
+      <div><h3>Videos</h3><p>Admin functions walkthrough, 9 min. Coming soon.</p></div>
+    </div>
+    <footer>Questions? Contact the USD GivePulse support team (add office hours and email here).</footer>
+  </section>
+</main>
+
+<script src="catalog.js"></script>
+<script>
+{
+  initSearch('');
+  const ROLES = ['admin','student','faculty','partner'];
+  const chipsBox = document.getElementById('chips');
+  chipsBox.innerHTML = Object.entries(PROGRAM_NAME).map(([k,v]) =>
+    `<label class="chip"><input type="radio" name="program" value="${k}"><span>${esc(k ? v : 'Not in a program')}</span></label>`).join('');
+
+  const row = t => t.built
+    ? `<li><a href="${t.href}">${esc(t.title)}<span class="for">${esc(t.roles.map(r => ROLE_NAME[r]).join(', '))}</span></a></li>`
+    : `<li><span class="none">${esc(t.title)}<span class="soon">Coming soon</span></span></li>`;
+
+  function render(){
+    const c = getChoice();
+    document.querySelectorAll('input[name=role]').forEach(i => i.checked = i.value === c.role);
+    document.querySelectorAll('input[name=program]').forEach(i => i.checked = i.value === c.program);
+
+    // Your training
+    const title = document.getElementById('yours-title'), list = document.getElementById('yours-list');
+    if (!c.role) {
+      title.textContent = 'Your training';
+      list.innerHTML = `<p class="empty-yours">Pick your role above to see your guides.</p>`;
+    } else {
+      title.textContent = `Training for ${ROLE_NAME[c.role]}${c.program ? ' · ' + PROGRAM_NAME[c.program] : ''}`;
+      const mine = CATALOG.filter(t => t.roles.includes(c.role))
+        .sort((a,b) => (b.programs.includes(c.program) - a.programs.includes(c.program)) || (!!b.built - !!a.built));
+      list.innerHTML = `<ul class="tut-list">${mine.map(row).join('')}</ul>`;
+    }
+
+    // Program note
+    const pn = document.getElementById('prog-note'), n = PROGRAM_NOTES[c.program];
+    pn.hidden = !n;
+    pn.innerHTML = n ? `<h3>For ${esc(n[0])}</h3>${n[1] ? `<p>${esc(n[1])}</p>` : ''}<p class="todo">${esc(n[2])}</p>` : '';
+
+    // Library: your role first
+    const order = c.role ? [c.role, ...ROLES.filter(r => r !== c.role)] : ROLES;
+    document.getElementById('library').innerHTML = order.map(r =>
+      `<div><h3>${esc(ROLE_NAME[r])}</h3><ul class="tut-list">${CATALOG.filter(t => t.roles.includes(r)).sort((a,b) => !!b.built - !!a.built).map(row).join('')}</ul></div>`).join('');
+  }
+
+  document.querySelectorAll('input[name=role]').forEach(i => i.addEventListener('change', () => { store.set('gp-role', i.value); render(); }));
+  chipsBox.addEventListener('change', e => { if (e.target.name === 'program') { store.set('gp-program', e.target.value); render(); } });
+
+  document.getElementById('copy').addEventListener('click', () => {
+    const c = getChoice(), out = document.getElementById('copied');
+    const p = new URLSearchParams(); if (c.role) p.set('role', c.role); if (c.program) p.set('program', c.program);
+    const link = location.origin + location.pathname + (p.toString() ? '?' + p : '');
+    if (navigator.clipboard) navigator.clipboard.writeText(link).then(() => out.textContent = 'Link copied.', () => out.textContent = link);
+    else out.textContent = link;
+  });
+
+  render();
+}
+</script>
+</body>
+</html>
