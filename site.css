@@ -1,22 +1,30 @@
+/* Fonts: Roboto (text) and Roboto Slab (headings), the family used by R's bookdown/robobook style.
+   Change fonts for the whole site here. */
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/400.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/500.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/roboto@5/700.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/roboto-slab@5/600.css");
+@import url("https://cdn.jsdelivr.net/npm/@fontsource/roboto-slab@5/700.css");
+
   :root{
     --stucco:#F6F8FA; --white:#FFFFFF; --ink:#0E2A47; --ink-2:#3E556E; --line:#D5DEE8;
     --tile:#2B6CB0; --tile-dark:#1E4F84; --sky:#DDEAF7;
     --pending:#B7791F; --pending-bg:#FBF1DF;
     --verified:#2F7D5B; --verified-bg:#E1F1E9;
     --disputed:#B23A2E; --disputed-bg:#F8E3E0;
-    --display:"Bricolage Grotesque Variable", "Segoe UI", system-ui, sans-serif;
-    --body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+    --display:"Roboto Slab", Georgia, serif;
+    --body:"Roboto", "Segoe UI", system-ui, sans-serif;
     --radius-s:6px; --radius-m:12px;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} *{transition:none!important;animation:none!important}}
-  body{margin:0;background:var(--stucco);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+  body{margin:0;background:var(--stucco);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.6}
   a{color:var(--tile-dark)}
   :focus-visible{outline:3px solid var(--tile);outline-offset:2px;border-radius:4px}
-  h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0}
-  h2{font-size:1.6rem;font-weight:700;letter-spacing:-.01em;margin-bottom:.75rem}
-  h3{font-size:1.15rem;font-weight:650}
+  h1,h2,h3{font-family:var(--display);line-height:1.2;margin:0;color:var(--ink)}
+  h2{font-size:1.45rem;font-weight:700;margin-bottom:.75rem}
+  h3{font-size:1.08rem;font-weight:600}
   p{margin:.5rem 0 1rem}
 
   /* ---------- Top bar with role switcher ---------- */
@@ -30,7 +38,7 @@
   .roles button{white-space:nowrap}
 
   /* ---------- Layout ---------- */
-  .wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem;display:grid;grid-template-columns:230px minmax(0,1fr);gap:3rem}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 1.25rem;display:grid;grid-template-columns:220px minmax(0,800px);justify-content:center;gap:3.5rem}
   @media (max-width:900px){.wrap{grid-template-columns:1fr;gap:0}.toc{display:none}}
   .toc{position:sticky;top:4.5rem;align-self:start;padding-top:2.5rem}
   .toc p{font-size:.85rem;color:var(--ink-2);margin:0 0 .5rem}
@@ -38,15 +46,15 @@
   .toc a{display:block;padding:.3rem .9rem;margin-left:-2px;border-left:2px solid transparent;color:var(--ink-2);text-decoration:none;font-size:.95rem}
   .toc a:hover{color:var(--ink)}
   .toc a.active{border-left-color:var(--tile);color:var(--ink);font-weight:700}
-  main{max-width:760px;padding:2.5rem 0 5rem}
-  section{padding-top:3.5rem;scroll-margin-top:4rem}
+  main{padding:2.25rem 0 4rem}
+  section{padding-top:2.25rem;scroll-margin-top:4rem}
 
   /* ---------- Hero ---------- */
   .crumb{font-size:.9rem;color:var(--ink-2);margin-bottom:.75rem}
   .crumb a{color:var(--ink-2)}
-  h1{font-size:clamp(2.1rem,4.5vw,3.1rem);font-weight:750;letter-spacing:-.02em}
-  .lede{font-size:1.2rem;color:var(--ink-2);max-width:60ch;margin:.75rem 0 1.25rem}
-  .facts{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-size:.95rem;color:var(--ink-2);margin-bottom:2rem}
+  h1{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:700}
+  .lede{font-size:1.15rem;color:var(--ink-2);max-width:62ch;margin:.6rem 0 1rem}
+  .facts{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-size:.95rem;color:var(--ink-2);margin-bottom:1.5rem}
   .facts b{color:var(--ink)}
 
   /* The memorable element: the click path */
@@ -79,7 +87,7 @@
 
   /* ---------- Steps (a real sequence, so numbered) ---------- */
   .steps{list-style:none;counter-reset:s;margin:1rem 0 0;padding:0}
-  .steps>li{counter-increment:s;position:relative;padding:0 0 1.9rem 3.25rem}
+  .steps>li{counter-increment:s;position:relative;padding:0 0 1.25rem 3.25rem}
   .steps>li::before{content:counter(s);position:absolute;left:0;top:-.1rem;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--ink);color:#fff;font-family:var(--display);font-weight:700;display:grid;place-items:center}
   .steps>li::after{content:"";position:absolute;left:1.02rem;top:2.2rem;bottom:.2rem;width:2px;background:var(--line)}
   .steps>li:last-child::after{display:none}
@@ -186,3 +194,11 @@
   .tbl th{text-align:left;font-family:var(--display);font-weight:650;padding:.6rem .75rem;border-bottom:2px solid var(--ink)}
   .tbl td{padding:.65rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
   .tbl td:first-child{font-weight:700}
+
+  /* ---------- Font roles ---------- */
+  .btnlike,.site-name,.tabs button,.step-n{font-family:var(--body)}
+  .btnlike{font-weight:500}
+  .steps h3{font-family:var(--body);font-weight:700;font-size:1.02rem}
+  .steps p{margin:.15rem 0 .35rem}
+  .toc{padding-top:2.25rem}
+  .toc a{font-size:.93rem}

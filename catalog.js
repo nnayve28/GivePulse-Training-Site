@@ -2,24 +2,24 @@
   // ---------- Site catalog: every USD tutorial, built or planned ----------
 // built:true pages link for real; the rest show "Coming soon" until written.
 const CATALOG = [
-  {id:'verify',  title:'Verify impacts and timesheets', roles:['admin'], programs:[], tags:'verify approve dispute bulk timesheet hours pending', built:true, href:'verify-impacts.html'},
-  {id:'edit',    title:'Edit or correct an impact', roles:['admin'], programs:[], tags:'edit fix wrong hours update impact', built:true, href:'edit-impact.html'},
-  {id:'addfor',  title:"Add an impact for someone who didn't register", roles:['admin'], programs:[], tags:'add impact unregistered walk-in', built:true, href:'add-impact-for-someone.html'},
-  {id:'roles',   title:'Give someone admin, event, or check-in access', roles:['admin'], programs:[], tags:'roles admin events manager check-in attendant access', built:true, href:'roles-and-access.html'},
-  {id:'export',  title:'Export verified hours for reports', roles:['admin','faculty'], programs:[], tags:'export report csv verified hours data', built:true, href:'export-hours.html'},
-  {id:'event',   title:'Create and publish an event', roles:['admin','partner'], programs:[], tags:'event create shift registration publish', built:true, href:'create-event.html'},
-  {id:'checkin', title:'Check volunteers in with kiosk or the mobile app', roles:['admin','partner'], programs:['yei'], tags:'check in sign in kiosk qr mobile app attendance', built:true, href:'check-in.html'},
-  {id:'affil',   title:'Subgroups vs. affiliates at USD', roles:['admin'], programs:['unit','border'], tags:'affiliate subgroup network partner', built:true, href:'subgroups-and-affiliates.html'},
-  {id:'log',     title:'Log an impact', roles:['student'], programs:[], tags:'log add impact hours reflection', built:true, href:'log-an-impact.html'},
-  {id:'timesheet', title:'Log a timesheet', roles:['student'], programs:['cc'], tags:'timesheet biweekly hours draft', built:true, href:'log-a-timesheet.html'},
-  {id:'course',  title:'Log hours for a C or PS course', roles:['student'], programs:['course'], tags:'course class service learning designated', built:true, href:'log-course-hours.html'},
-  {id:'fix',     title:'Fix an impact logged to the wrong group', roles:['student'], programs:[], tags:'wrong group move fix impact resend', built:true, href:'fix-an-impact.html'},
-  {id:'transcript', title:'Download your hours transcript', roles:['student'], programs:['cc','smac'], tags:'transcript certificate summary proof hours', built:true, href:'hours-transcript.html'},
-  {id:'class',   title:'Find and manage your class page', roles:['faculty'], programs:['course'], tags:'class course page academia', built:true, href:'class-page.html'},
-  {id:'canvas',  title:'Use GivePulse with Canvas', roles:['faculty','student'], programs:['course'], tags:'canvas lms course link integration lti module', built:true, href:'canvas.html'},
-  {id:'term',    title:'Close a class at the end of the term', roles:['faculty'], programs:['course'], tags:'close term class semester', built:true, href:'close-a-term.html'},
-  {id:'join',    title:'Affiliate your organization with USD', roles:['partner'], programs:[], tags:'affiliate join partner organization group', built:true, href:'affiliate-with-usd.html'},
-  {id:'pverify', title:'Verify student hours as a site supervisor', roles:['partner'], programs:['cc','yei','smac','course'], tags:'verify dispute student hours supervisor', built:true, href:'partner-verify-hours.html'}
+  {id:'verify',  title:'Verify impacts and timesheets', desc:'Review logged hours, then verify, fix, or dispute them.', roles:['admin'], programs:[], tags:'verify approve dispute bulk timesheet hours pending', built:true, href:'verify-impacts.html'},
+  {id:'edit',    title:'Edit or correct an impact', desc:'Fix a wrong date, hours, verifier, or sharing setting before you verify.', roles:['admin'], programs:[], tags:'edit fix wrong hours update impact', built:true, href:'edit-impact.html'},
+  {id:'addfor',  title:"Add an impact for someone who didn't register", desc:'Record hours for a person who served but never signed up, or for many people at once.', roles:['admin'], programs:[], tags:'add impact unregistered walk-in', built:true, href:'add-impact-for-someone.html'},
+  {id:'roles',   title:'Give someone admin, event, or check-in access', desc:'Pick the smallest role that lets someone do their job, and remove it when they\'re done.', roles:['admin'], programs:[], tags:'roles admin events manager check-in attendant access', built:true, href:'roles-and-access.html'},
+  {id:'export',  title:'Export verified hours for reports', desc:'Pull a clean CSV of verified hours for USD reporting.', roles:['admin','faculty'], programs:[], tags:'export report csv verified hours data', built:true, href:'export-hours.html'},
+  {id:'event',   title:'Create and publish an event', desc:'Post a service opportunity so people can register and log hours.', roles:['admin','partner'], programs:[], tags:'event create shift registration publish', built:true, href:'create-event.html'},
+  {id:'checkin', title:'Check volunteers in with kiosk or the mobile app', desc:'Sign people in at the event so their hours are recorded for you.', roles:['admin','partner'], programs:['yei'], tags:'check in sign in kiosk qr mobile app attendance', built:true, href:'check-in.html'},
+  {id:'affil',   title:'Subgroups vs. affiliates at USD', desc:'Connect your group with campus units and community partners the right way.', roles:['admin'], programs:['unit','border'], tags:'affiliate subgroup network partner', built:true, href:'subgroups-and-affiliates.html'},
+  {id:'log',     title:'Log an impact', desc:'Record your service hours so they count.', roles:['student'], programs:[], tags:'log add impact hours reflection', built:true, href:'log-an-impact.html'},
+  {id:'timesheet', title:'Log a timesheet', desc:'Log several dates of service in one submission.', roles:['student'], programs:['cc'], tags:'timesheet biweekly hours draft', built:true, href:'log-a-timesheet.html'},
+  {id:'course',  title:'Log hours for a C or PS course', desc:'Make sure your service counts for your class.', roles:['student'], programs:['course'], tags:'course class service learning designated', built:true, href:'log-course-hours.html'},
+  {id:'fix',     title:'Fix an impact logged to the wrong group', desc:'Correct a mistake in an impact you already submitted.', roles:['student'], programs:[], tags:'wrong group move fix impact resend', built:true, href:'fix-an-impact.html'},
+  {id:'transcript', title:'Download your hours transcript', desc:'Get proof of your verified service hours.', roles:['student'], programs:['cc','smac'], tags:'transcript certificate summary proof hours', built:true, href:'hours-transcript.html'},
+  {id:'class',   title:'Find and manage your class page', desc:'See your students\' course hours and reflections in one place.', roles:['faculty'], programs:['course'], tags:'class course page academia', built:true, href:'class-page.html'},
+  {id:'canvas',  title:'Use GivePulse with Canvas', desc:'Get students from your Canvas course to GivePulse to log their hours.', roles:['faculty','student'], programs:['course'], tags:'canvas lms course link integration lti module', built:true, href:'canvas.html'},
+  {id:'term',    title:'Close a class at the end of the term', desc:'Close finished classes so the data is preserved and new terms stay clean.', roles:['faculty'], programs:['course'], tags:'close term class semester', built:true, href:'close-a-term.html'},
+  {id:'join',    title:'Affiliate your organization with USD', desc:'Get your organization on GivePulse and connected to USD students.', roles:['partner'], programs:[], tags:'affiliate join partner organization group', built:true, href:'affiliate-with-usd.html'},
+  {id:'pverify', title:'Verify student hours as a site supervisor', desc:'Confirm the hours USD students served at your site.', roles:['partner'], programs:['cc','yei','smac','course'], tags:'verify dispute student hours supervisor', built:true, href:'partner-verify-hours.html'}
 ];
 const ROLE_NAME = {admin:'Admin & staff', student:'Student', faculty:'Faculty', partner:'Partner'};
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

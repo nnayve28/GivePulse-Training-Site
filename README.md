@@ -35,7 +35,9 @@ Edit `PROGRAM_NOTES` in `catalog.js`. No rebuild needed.
 
 ## Change colors or fonts
 
-Edit the variables at the top of `site.css` (`--ink`, `--tile`, etc.). No rebuild needed.
+All pages share `site.css`. Colors are the variables near the top (`--ink`, `--tile`, etc.).
+Fonts are the `@import` lines at the very top (Roboto for text, Roboto Slab for headings,
+the family used by R's bookdown/robobook style) plus `--body` and `--display`. No rebuild needed.
 
 ## Before going live
 

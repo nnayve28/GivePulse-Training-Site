@@ -48,12 +48,8 @@ head_html <- function(title, search) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>', esc_attr(title), ' · USD GivePulse Training</title>
+<title>', esc_attr(title), ' \u00b7 USD GivePulse Training</title>
 <meta name="claude:search" content="', esc_attr(search), '">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/index.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/atkinson-hyperlegible@5/700.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -91,7 +87,8 @@ render_block <- function(b) {
   if (type == "steps") {
     items <- cat0(vapply(b$steps, function(s) {
       shot <- if (nzchar(s$screenshot %||% "")) paste0('<div class="shot">Screenshot: ', s$screenshot, "</div>") else ""
-      paste0("<li><h3>", md(s$title), "</h3><p>", md(s$text), "</p>", shot, "</li>")
+      text <- if (nzchar(s$text %||% "")) paste0("<p>", md(s$text), "</p>") else ""
+      paste0("<li><h3>", md(s$title), "</h3>", text, shot, "</li>")
     }, ""))
     return(paste0('<ol class="steps">', items, "</ol>"))
   }
@@ -187,10 +184,14 @@ render_page <- function(pg) {
 # ---------- build everything ----------
 
 build_site <- function(content = "content/pages.json", out_dir = ".") {
-  site <- read_json(content, simplifyVector = FALSE)
+  txt <- paste(readLines(content, encoding = "UTF-8", warn = FALSE), collapse = "\n")
+  site <- fromJSON(txt, simplifyVector = FALSE)
   for (pg in site$pages) {
     path <- file.path(out_dir, pg$file)
-    writeLines(render_page(pg), path, sep = "", useBytes = TRUE)
+    # Always write UTF-8, whatever the computer's language settings
+    con <- file(path, open = "wb")
+    writeBin(charToRaw(enc2utf8(render_page(pg))), con)
+    close(con)
     message("wrote ", pg$file)
   }
   invisible(length(site$pages))
